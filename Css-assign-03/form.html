@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <style>
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+     }   
+
+     body{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+     }
+
+    .form-header{
+        background-color:#243b63;
+        color: azure;
+        padding: 10px;
+        font-weight: light;
+     }
+
+     .form-body{
+        padding: 20px;
+     }
+
+     .form-2{
+        padding: 20px;
+     }
+     .Add-Course{
+        margin: 10px;
+        padding: 10px 40px;
+        font-weight: bold;
+        background-color: aqua;
+        color: bisque;
+     }
+
+     .btn{
+        margin: 10px;
+        padding: 10px 70px;
+        font-weight: bold;
+        background-color: aqua;
+        color: bisque;
+     }
+
+     .btn-1{
+        margin: 10px;
+        padding: 10px 40px;
+        font-weight: bold;
+     }
+
+     .btn-2{
+        margin: 10px;
+        padding: 10px 40px;
+        font-weight: bold;
+     }
+
+     .btn-3{
+      margin: 10px;
+      padding: 10px 20px;
+      background-color: #243b63;
+      color: bisque;
+      font-weight: bold;
+     }
+     .btn-4{
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 10%;
+     }
+     
+
+    </style>
+
+    <div class="form-header">
+        New Pre-Registration
+    </div>
+
+    <div class="form-body">
+    <div class="form-1">
+        <div class="form-2">
+
+            <label for="">Type:</label>&nbsp;&nbsp;
+               <input type="radio" name="type">Public&nbsp;
+               <input type="radio" name="type">Private&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                <label for="">Billing Branch:
+                    <input type="text">
+                </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       
+                <label for="">Solution Type:
+                    <input type="text">
+                </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                <label for="">Dated:
+                    <input type="date">
+                </label>
+        </div>
+        </div>
+
+    <div class="form-1">
+        <div class="form-2">
+
+            <label for="">Course Name:
+                <input type="text" size="60">
+            </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+               
+            <button class="Add-Course">Add Course</button>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    
+       
+            <label for="">Assesment:</label>
+            <input type="radio">Yes
+            <input type="radio">No    
+        </div>
+        </div>
+
+     <div class="form-1">
+        <div class="form-2">
+
+              <label for="">Client Requested Course Name:
+                <input type="text" size="30">
+              </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+              <label for="">Course Name Arabic:
+                <input type="text" size="30">
+              </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+              <label for="">Program/Path:
+                <input type="text" size="30">
+              </label>
+     </div>
+    </div>
+
+    <div class="form-1">
+        <div class="form-2">
+
+              <label for="">Course Division:
+                <input type="text" size="40">
+              </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+              <label for="">Marital language:
+                <input type="text" size="30">
+              </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+              <label for="">Language Of Delivery:
+                <input type="text" size="30">
+              </label>
+     </div>
+    </div>
+
+    <div class="form-1">
+        <div class="form-2">
+
+              <label for="">Course Duration(Days):
+                <input type="text" size="40">
+              </label>&nbsp;&nbsp;
+
+              <label for="">Course Manual(USD):
+                <input type="text" size="30">
+              </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+              <label for="">Course Lab(USD):
+                <input type="text" size="30">
+              </label>
+     </div>
+    </div>
+
+    <div class="form-1">
+        <div class="form-2">
+
+            <button class="btn">PDF Outline</button>
+            <button class="btn">PPT Outline</button>
+            <button class="btn">DOC Outline</button>
+
+             <label for="">Attachment:</label>
+             <button class="btn-1">Choose File</button>
+             <button class="btn-2">No File Choosen</button>
+     </div>
+    </div>
+
+    <div class="form-1">
+        <div class="form-2">
+
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox">&nbsp;&nbsp;&nbsp;&nbsp;Outline Shared By Client. <br><br><br>
+
+           <label for="">Course Description: <br>
+            <textarea name="" id="" rows="5" cols="150"></textarea>
+           </label> <br><br>
+
+           <button class="btn-3">Save Pre Registration</button>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+           <button class="btn-4">Delete</button>
+     </div>
+    </div>
+
+
+    </div>
+</body>
+</html>
